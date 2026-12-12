@@ -1,0 +1,35 @@
+===== HILL CLIMBING RESULTS =====
+Initial Penalty: 8400
+Iterations: 3
+Final Penalty: 0
+Status: Valid timetable found.
+Students without seats: 0
+
+===== EXAM TIMETABLE =====
++-----+----------------+---------+----------+----------+----------------------+
+| No  | Subject        | Level   | Students | Time     | Room(s)              |
++-----+----------------+---------+----------+----------+----------------------+
+| 1   | Mathematics    | 1       | 2        | 13:00    | R103                 |
+| 2   | Physics        | 1       | 2        | 09:00    | R103                 |
+| 3   | Programming    | 2       | 3        | 11:00    | R103                 |
+| 4   | Database       | 2       | 2        | 13:00    | R101                 |
+| 5   | Networks       | 3       | 2        | 09:00    | R101                 |
++-----+----------------+---------+----------+----------+----------------------+
+
+ROOM AND STUDENT ALLOCATION
+
+Mathematics: R103 
+    Room R103 (capacity 3): 201 203 
+
+Physics: R103 
+    Room R103 (capacity 3): 202 203 
+
+Programming: R103 
+    Room R103 (capacity 3): 203 204 205 
+
+Database: R101 
+    Room R101 (capacity 2): 204 205 
+
+Networks: R101 
+    Room R101 (capacity 2): 204 205 
+
